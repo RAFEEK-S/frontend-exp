@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace;
+  overflow-x: hidden;
+}
+
+:root {
+  --clr-lightblue: #5ea3ec;
+  --clr-lightred: #f64444;
+  --clr-black: #000;
+  --clr-paleyellow: #ffb400;
+  --clr-white: #fff;
+}
+
+.section-main {
+  display: grid;
+  grid-template-columns:7fr 1fr;
+  
+}
+
+.section-two {
+  display: flex;
+  justify-content:flex-end;
+  align-items: flex-start;
+  
+}
+.boxes {
+  width: 50px;
+  height: 700px;
+}
+
+.box1 {
+  background-color: var(--clr-lightblue);
+}
+.box2 {
+  background-color: var(--clr-paleyellow);
+}
+.box3 {
+  background-color: var(--clr-lightred);
+}
+
+.section-two div p {
+  rotate: 90deg;
+  line-height: 700px;
+  text-transform: capitalize;
+  font-weight: bold;
+
+  font-size: 20px;
+}
+
+@media screen and (max-width: 819px) {
+  .boxes {
+    width: 70px;
+  }
+}
+/* ************************ section-first-started *********** */
+
+.section-first img {
+  width: 100px;
+}
+.section-first p {
+  font-size: 60px;
+  letter-spacing: 5px;
+  padding: 50px 20px;
+
+  font-weight: lighter;
+}
+.first-img img {
+  width: 100%;
+  height:auto;
+  object-fit: cover;
+  overflow: hidden;
+}
+
+/* *******************section-first-ended ***************** */
+/* *******************section-second-started *************** */
+
+.section-second p {
+  font-size: 100px;
+  text-transform: capitalize;
+  font-weight: lighter;
+}
+
+.section-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+
+}
+.section-card p {
+  font-size: 20px;
+  max-width: 200px;
+}
+
+.section-card img {
+  width: 300px;
+  height: auto;
+}
+
+@media screen and (max-width: 1200px) {
+  .section-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+  .section-card img {
+    width: 300px;
+    height: auto;
+  }
+
+  .section-card p {
+    font-size: 40px;
+    max-width: 200px;
+  }
+}
+
+@media screen and (max-width: 850px) {
+  .section-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  }
+  .section-card img {
+    width: 500px;
+    height: auto;
+  }
+
+  .section-card p {
+    font-size: 40px;
+    max-width: 200px;
+  }
+}
+@media screen and (max-width: 690px) {
+  .section-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  }
+  .section-card img {
+    width: 500px;
+    height: auto;
+  }
+
+  .section-card p {
+    font-size: 40px;
+    max-width: 200px;
+  }
+}
